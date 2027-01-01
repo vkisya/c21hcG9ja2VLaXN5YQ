@@ -12,43 +12,39 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Kisya =====
-[1]Kisya       |11:55:14 | 31-12-2026| login OK @vkisyaa | score=5230 rank=742
-[1]Kisya       |11:55:14 | 31-12-2026| serverTime=2026-12-31T11:55:13.000Z local=2026-12-31T11:55:14.328Z
+[1]Kisya       |12:08:27 | 01-01-2027| login OK @vkisyaa | score=5290 rank=701
+[1]Kisya       |12:08:27 | 01-01-2027| serverTime=2027-01-01T12:08:27.000Z local=2027-01-01T12:08:27.326Z
 --> [1]Kisya menjalankan: Claim Daily
-[1]Kisya       |11:55:15 | 31-12-2026| daily: OK +10 poin score=5240
---> [1]Kisya menjalankan: Auto All Tasks (5 pending)
-[1]Kisya       |11:55:17 | 31-12-2026| [1/5] 5173f730 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"5173f730-8085-41f4-b192-54cdef9356f8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213856577344258 | proof=https://x.com/vkisyaa/status/2138604306121059506
-[1]Kisya       |11:55:17 | 31-12-2026| delay 10s...
-[1]Kisya       |11:55:28 | 31-12-2026| [2/5] 0552f89c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"5173f730-8085-41f4-b192-54cdef9356f8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213856577344258 | proof=https://x.com/vkisyaa/status/2138604458503625355
-[1]Kisya       |11:55:28 | 31-12-2026| delay 10s...
-[1]Kisya       |11:55:40 | 31-12-2026| [3/5] 27da4ad6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"5173f730-8085-41f4-b192-54cdef9356f8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213856577344258 | proof=https://x.com/vkisyaa/status/2138604439738331084
-[1]Kisya       |11:55:40 | 31-12-2026| delay 10s...
-[1]Kisya       |11:55:51 | 31-12-2026| [4/5] 43e1f4f2 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"5173f730-8085-41f4-b192-54cdef9356f8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213856577344258 | proof=https://x.com/vkisyaa/status/2138604626820397323
-[1]Kisya       |11:55:51 | 31-12-2026| delay 10s...
-[1]Kisya       |11:56:03 | 31-12-2026| [5/5] 59c1ef2b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"5173f730-8085-41f4-b192-54cdef9356f8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213856577344258 | proof=https://x.com/vkisyaa/status/2138604486335112684
-[1]Kisya       |11:56:03 | 31-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Kisya       |11:56:04 | 31-12-2026| [1/1] 5173f730 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"5173f730-8085-41f4-b192-54cdef9356f8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2138565773442585 | proof=https://x.com/vkisyaa/status/2138604538901059198
+[1]Kisya       |12:08:28 | 01-01-2027| daily: OK +10 poin score=5300
+--> [1]Kisya menjalankan: Auto All Tasks (3 pending)
+[1]Kisya       |12:08:30 | 01-01-2027| [1/3] a4e9e3a2 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"a4e9e3a2-2de2-470c-880e-4acde97334e3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213894313531713 | proof=https://x.com/vkisyaa/status/2138970099575194755
+[1]Kisya       |12:08:30 | 01-01-2027| delay 10s...
+[1]Kisya       |12:08:42 | 01-01-2027| [2/3] e5a8797e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"a4e9e3a2-2de2-470c-880e-4acde97334e3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213894313531713 | proof=https://x.com/vkisyaa/status/2138970328505191028
+[1]Kisya       |12:08:42 | 01-01-2027| delay 10s...
+[1]Kisya       |12:08:53 | 01-01-2027| [3/3] f2666c8f (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"a4e9e3a2-2de2-470c-880e-4acde97334e3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213894313531713 | proof=https://x.com/vkisyaa/status/2138970305694797802
+[1]Kisya       |12:08:53 | 01-01-2027| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Kisya       |12:08:54 | 01-01-2027| [1/1] a4e9e3a2 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"a4e9e3a2-2de2-470c-880e-4acde97334e3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2138943135317135 | proof=https://x.com/vkisyaa/status/2138970182832274707
 --> [1]Kisya menjalankan: Watch Anime
-[1]Kisya       |11:56:04 | 31-12-2026| watch: semua video sudah completed
+[1]Kisya       |12:08:55 | 01-01-2027| watch: semua video sudah completed
 --> [1]Kisya menjalankan: Read Article
-[1]Kisya       |11:56:05 | 31-12-2026| news: 38/38 artikel selesai dibaca
-[1]Kisya       |11:56:06 | 31-12-2026| mint eligibility: {"userId":"2010327040713707520","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@vkisya","status":"submitted","revision":"c7d4c54c-e692-4f6a-b642-82da57e9b2c8","
-[1]Kisya       |11:56:06 | 31-12-2026| news: semua artikel sudah dibaca
+[1]Kisya       |12:08:55 | 01-01-2027| news: 38/38 artikel selesai dibaca
+[1]Kisya       |12:08:56 | 01-01-2027| mint eligibility: {"userId":"2010327040713707520","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@vkisya","status":"submitted","revision":"c7d4c54c-e692-4f6a-b642-82da57e9b2c8","
+[1]Kisya       |12:08:56 | 01-01-2027| news: semua artikel sudah dibaca
 --> [1]Kisya menjalankan: Quiz Anime
 --> [1]Kisya menjalankan: Music Missions (realtime, bisa lama!)
-[1]Kisya       |11:56:07 | 31-12-2026| music: kedua misi sudah tercapai, stop
-[1]Kisya       |11:56:07 | 31-12-2026| mission music-listens-10: sudah diklaim
-[1]Kisya       |11:56:07 | 31-12-2026| mission music-minutes-30: sudah diklaim
-[1]Kisya       |11:56:07 | 31-12-2026| mission anime-completed-3: sudah diklaim
+[1]Kisya       |12:08:57 | 01-01-2027| music: kedua misi sudah tercapai, stop
+[1]Kisya       |12:08:57 | 01-01-2027| mission music-listens-10: sudah diklaim
+[1]Kisya       |12:08:57 | 01-01-2027| mission music-minutes-30: sudah diklaim
+[1]Kisya       |12:08:57 | 01-01-2027| mission anime-completed-3: sudah diklaim
 --> [1]Kisya menjalankan: Claim Missions
-[1]Kisya       |11:56:07 | 31-12-2026| mission music-listens-10: sudah diklaim
-[1]Kisya       |11:56:07 | 31-12-2026| mission music-minutes-30: sudah diklaim
-[1]Kisya       |11:56:07 | 31-12-2026| mission anime-completed-3: sudah diklaim
+[1]Kisya       |12:08:58 | 01-01-2027| mission music-listens-10: sudah diklaim
+[1]Kisya       |12:08:58 | 01-01-2027| mission music-minutes-30: sudah diklaim
+[1]Kisya       |12:08:58 | 01-01-2027| mission anime-completed-3: sudah diklaim
 --> [1]Kisya menjalankan: Check Eligibility
 
 --- eligibility [1]Kisya ---
-  @vkisyaa | score=5230 rank=742
-  tasks    [#########-----------] 4/9
+  @vkisyaa | score=5290 rank=701
+  tasks    [###########---------] 4/7
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -59,17 +55,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Kisya menjalankan: Read Manga
-[1]Kisya       |11:56:09 | 31-12-2026| manga: 0/13 chapter belum completed
+[1]Kisya       |12:09:00 | 01-01-2027| manga: 0/13 chapter belum completed
 --> [1]Kisya menjalankan: Get Gift
-[1]Kisya       |11:56:11 | 31-12-2026| gift: 3/12 belum diterima
-[1]Kisya       |11:56:12 | 31-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Kisya       |11:56:14 | 31-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Kisya       |11:56:17 | 31-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Kisya       |12:09:02 | 01-01-2027| gift: 3/12 belum diterima
+[1]Kisya       |12:09:03 | 01-01-2027| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Kisya       |12:09:05 | 01-01-2027| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Kisya       |12:09:08 | 01-01-2027| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Kisya menjalankan: Setup Profile
-[1]Kisya       |11:56:20 | 31-12-2026| profile: bio="https://x.com/vkisyaa" fav=mony rewardAt=1791714344
-[1]Kisya       |11:56:20 | 31-12-2026| profile: bonus sudah diklaim, skip
+[1]Kisya       |12:09:10 | 01-01-2027| profile: bio="https://x.com/vkisyaa" fav=mony rewardAt=1791714344
+[1]Kisya       |12:09:10 | 01-01-2027| profile: bonus sudah diklaim, skip
 --> [1]Kisya menjalankan: Bind Wallet
-[1]Kisya       |11:56:20 | 31-12-2026| wallet: sudah terikat ENmHjyBcLM... (solana)
+[1]Kisya       |12:09:11 | 01-01-2027| wallet: sudah terikat ENmHjyBcLM... (solana)
 
 == RINGKASAN ==
-- Kisya: daily=claimed | tasks OK 6/6 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Kisya: daily=claimed | tasks OK 4/4 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
